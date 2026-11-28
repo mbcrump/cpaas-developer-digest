@@ -5,8 +5,26 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 28 Nov 2026 00:03:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 22:30:26 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-11-28</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-11-28.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-11-28.html</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-11-28.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-11-28</h1>
+<p>Generated: 2026-11-28 14:29 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/what-is-call-deflection.html" rel="noopener noreferrer">Call Deflection: Strategies, Channels, and the Trade-Offs</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-11-27">2026-11-27</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="nextiva">Nextiva</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/what-is-call-deflection.html" rel="noopener noreferrer">Call Deflection: Strategies, Channels, and the Trade-Offs</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-11-27">2026-11-27</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-11-27</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-11-27.html</link>
