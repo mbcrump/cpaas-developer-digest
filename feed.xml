@@ -5,8 +5,40 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:55:30 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:54:49 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-02</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-02.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-02.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-02</h1>
+<p>Generated: 2026-12-02 05:54 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-node-sdk/releases/tag/v3.31.2" rel="noopener noreferrer">3.31.2</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Node SDK Releases</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/introducing-version-1-7-of-the-vonage-video-reference-app-for-web" rel="noopener noreferrer">Introducing Version 1.7 of the Vonage Video Reference App for Web</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/spectrum-business-ringcentral-ai-receptionist/" rel="noopener noreferrer">Turn more calls into customers: RingCentral AI Receptionist is now available with Spectrum Business</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-02">2026-12-02</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="ringcentral">RingCentral</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/spectrum-business-ringcentral-ai-receptionist/" rel="noopener noreferrer">Turn more calls into customers: RingCentral AI Receptionist is now available with Spectrum Business</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-02">2026-12-02</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/hipaa-call-center-requirements/" rel="noopener noreferrer">HIPAA call center requirements: 2026 guide</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+</ul>
+<h3 id="twilio">Twilio</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/conversations-ios/releases/tag/v4.0.10" rel="noopener noreferrer">Twilio Conversations Client iOS 4.0.10</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Conversations iOS SDK Releases</span><time datetime="2026-12-02">2026-12-02</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.npmjs.com/package/twilio-video/v/2.36.2" rel="noopener noreferrer">Twilio Video JavaScript SDK 2.36.2 released</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Video JavaScript SDK Releases</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-node/releases/tag/fern-generation-base--fernapi--fern-typescript-node-sdk" rel="noopener noreferrer">fern-generation-base--fernapi--fern-typescript-node-sdk</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Node SDK Releases</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+</ul>
+<h3 id="vonage">Vonage</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-node-sdk/releases/tag/v3.31.2" rel="noopener noreferrer">3.31.2</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Node SDK Releases</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/introducing-version-1-7-of-the-vonage-video-reference-app-for-web" rel="noopener noreferrer">Introducing Version 1.7 of the Vonage Video Reference App for Web</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-01">2026-12-01</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-11-30</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-11-30.html</link>
