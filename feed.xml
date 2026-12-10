@@ -5,8 +5,51 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:53:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:16:37 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-09</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-09.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-09.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-09</h1>
+<p>Generated: 2026-12-09 22:16 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-client-sdk-ios/releases/tag/v2.11.4" rel="noopener noreferrer">v2.11.4</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage iOS Client SDK Releases</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=gn4cv3IHK0w" rel="noopener noreferrer">Vonage Startup Office Hours: From Onboarding to Scaling Your APIs</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Dev YouTube</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/video-streaming-api" rel="noopener noreferrer">Livestreaming with Python, FastAPI, and Vonage Video</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="infobip">Infobip</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=Whz--2b7NJE" rel="noopener noreferrer">Oracle x Infobip: How to choose the business processes where AI agents can help</a><span class="story-meta"><span class="provider-badge" data-provider="infobip">Infobip</span><span>Infobip YouTube</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+</ul>
+<h3 id="nextiva">Nextiva</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/shared-inbox.html" rel="noopener noreferrer">Shared Inbox: The Complete Guide for Growing Teams</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/ai-receptionist-for-property-management.html" rel="noopener noreferrer">AI Receptionist for Property Management: Complete Guide</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/talkdesk-vs-nextiva.html" rel="noopener noreferrer">Talkdesk vs. Nextiva: Which Platform Fits Your Team?</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+</ul>
+<h3 id="sinch">Sinch</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=938bSmXzXLI" rel="noopener noreferrer">Getting Your Voice AI Demo onto the Phone Network | Sinch Voice API v2</a><span class="story-meta"><span class="provider-badge" data-provider="sinch">Sinch</span><span>Sinch YouTube</span><time datetime="2026-12-10">2026-12-10</time></span></li>
+<li class="story-item"><a class="story-link" href="https://sinch.com/blog/rcs-entry-points-bfcm-holiday-returns/" rel="noopener noreferrer">Let shoppers start the conversation: RCS entry points for BFCM sales and holiday returns</a><span class="story-meta"><span class="provider-badge" data-provider="sinch">Sinch</span><span>Sinch Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+</ul>
+<h3 id="twilio">Twilio</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/data-destinations-new-q4-connectors" rel="noopener noreferrer">New Connectors and Webhook Security Enhancements in Twilio Data Destinations</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/whatsapp-pix-boletos-and-pay-links" rel="noopener noreferrer">Boletos, Payment Links, and Pix features are now fully supported on WhatsApp</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-08">2026-12-08</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/rcs-location-calendar-suggestions" rel="noopener noreferrer">RCS View Location, Share Location, and Request Location suggestions are now available in Content Templates</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-08">2026-12-08</time></span></li>
+</ul>
+<h3 id="vonage">Vonage</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-client-sdk-ios/releases/tag/v2.11.4" rel="noopener noreferrer">v2.11.4</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage iOS Client SDK Releases</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=gn4cv3IHK0w" rel="noopener noreferrer">Vonage Startup Office Hours: From Onboarding to Scaling Your APIs</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Dev YouTube</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/video-streaming-api" rel="noopener noreferrer">Livestreaming with Python, FastAPI, and Vonage Video</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-09">2026-12-09</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-08</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-08.html</link>
