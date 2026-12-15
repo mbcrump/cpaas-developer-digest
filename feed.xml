@@ -5,8 +5,48 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:28:25 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 12:42:04 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-15</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-15.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-15.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-15</h1>
+<p>Generated: 2026-12-15 04:41 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/record-a-phone-message-with-php-dr" rel="noopener noreferrer">Record a Phone Message With PHP and Vonage</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=JIBFI_g1aQU" rel="noopener noreferrer">Ep 2: Set AI Spend Limits Per Key and Customer</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=oCau2J5bqf4" rel="noopener noreferrer">Ep 1: Stop Sharing One AI API Key</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="sinch">Sinch</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=EHGML34C2eA" rel="noopener noreferrer">How Kijiji sends 250 million emails a year with 99% delivery</a><span class="story-meta"><span class="provider-badge" data-provider="sinch">Sinch</span><span>Sinch YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+</ul>
+<h3 id="telnyx">Telnyx</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=JIBFI_g1aQU" rel="noopener noreferrer">Ep 2: Set AI Spend Limits Per Key and Customer</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=oCau2J5bqf4" rel="noopener noreferrer">Ep 1: Stop Sharing One AI API Key</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=VNXGsyHJjhQ" rel="noopener noreferrer">How We Built Our Own AI Call Center on Telnyx</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+</ul>
+<h3 id="twilio">Twilio</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-oai/releases/tag/2.13.0" rel="noopener noreferrer">2.13.0</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio OpenAPI Specification Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=TwMouws57Og" rel="noopener noreferrer">Checkout.com on Preparing for an AI-First Future: &quot;Treat It Like a Marathon&quot; | Hot Coffee, Hot Take</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=KU1GWKPKJBU" rel="noopener noreferrer">Why Too Good To Go Wants You Off the Couch (And How It Builds Customer Trust) | Hot Coffee, Hot Take</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+</ul>
+<h3 id="vonage">Vonage</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/record-a-phone-message-with-php-dr" rel="noopener noreferrer">Record a Phone Message With PHP and Vonage</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+</ul>
+<h2 id="source-warnings">Source Warnings</h2>
+<ul>
+<li>Sinch Blog: Response status code does not indicate success: 403 (Forbidden).</li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-13</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-13.html</link>
