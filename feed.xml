@@ -5,7 +5,7 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 12:42:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:42:47 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>CPaaS Developer Digest - 2026-12-15</title>
@@ -14,37 +14,49 @@
       <pubDate>Tue, 15 Dec 2026 12:00:00 GMT</pubDate>
       <description>Developer-centric CPaaS updates for 2026-12-15.</description>
       <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-15</h1>
-<p>Generated: 2026-12-15 04:41 -08:00</p>
+<p>Generated: 2026-12-15 23:42 -08:00</p>
 <h2 id="highlights">Highlights</h2>
 <ul>
-<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/record-a-phone-message-with-php-dr" rel="noopener noreferrer">Record a Phone Message With PHP and Vonage</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-14">2026-12-14</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=JIBFI_g1aQU" rel="noopener noreferrer">Ep 2: Set AI Spend Limits Per Key and Customer</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=oCau2J5bqf4" rel="noopener noreferrer">Ep 1: Stop Sharing One AI API Key</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-python-sdk/releases/tag/v4.11.0" rel="noopener noreferrer">v4.11.0</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Python SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/opentok-documentation-is-now-in-the-vonage-developer-center" rel="noopener noreferrer">OpenTok Documentation Is Now in the Vonage Developer Center</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ringex-holiday-toolkit-6-features-for-a-smooth-holiday-season/" rel="noopener noreferrer">RingEX holiday toolkit: 6 features for a smooth holiday season</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
 </ul>
 <h2 id="by-provider">By Provider</h2>
-<h3 id="sinch">Sinch</h3>
+<h3 id="nextiva">Nextiva</h3>
 <ul>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=EHGML34C2eA" rel="noopener noreferrer">How Kijiji sends 250 million emails a year with 99% delivery</a><span class="story-meta"><span class="provider-badge" data-provider="sinch">Sinch</span><span>Sinch YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/improve-customer-experience.html" rel="noopener noreferrer">How to Improve Customer Experience: 11 Strategies That Work</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/nextiva-vs-aircall.html" rel="noopener noreferrer">Nextiva vs. Aircall: Cloud Phone System Comparison</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-14">2026-12-14</time></span></li>
 </ul>
-<h3 id="telnyx">Telnyx</h3>
+<h3 id="ringcentral">RingCentral</h3>
 <ul>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=JIBFI_g1aQU" rel="noopener noreferrer">Ep 2: Set AI Spend Limits Per Key and Customer</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=oCau2J5bqf4" rel="noopener noreferrer">Ep 1: Stop Sharing One AI API Key</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=VNXGsyHJjhQ" rel="noopener noreferrer">How We Built Our Own AI Call Center on Telnyx</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ringex-holiday-toolkit-6-features-for-a-smooth-holiday-season/" rel="noopener noreferrer">RingEX holiday toolkit: 6 features for a smooth holiday season</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/off-channel-fines-ringcentral-compliance-center/" rel="noopener noreferrer">Off-channel fines top $3B: How RingCentral Compliance Center helps</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
 </ul>
 <h3 id="twilio">Twilio</h3>
 <ul>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-go/releases/tag/v1.34.1" rel="noopener noreferrer">v1.34.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Go SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-csharp/releases/tag/8.3.1" rel="noopener noreferrer">8.3.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio C# .NET SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-ruby/releases/tag/7.14.1" rel="noopener noreferrer">7.14.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Ruby SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-python/releases/tag/9.14.1" rel="noopener noreferrer">9.14.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Python SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-java/releases/tag/13.3.1" rel="noopener noreferrer">13.3.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Java SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-php/releases/tag/8.15.1" rel="noopener noreferrer">8.15.1</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio PHP SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
 <li class="story-item"><a class="story-link" href="https://github.com/twilio/twilio-oai/releases/tag/2.13.0" rel="noopener noreferrer">2.13.0</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio OpenAPI Specification Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=TwMouws57Og" rel="noopener noreferrer">Checkout.com on Preparing for an AI-First Future: &quot;Treat It Like a Marathon&quot; | Hot Coffee, Hot Take</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
-<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=KU1GWKPKJBU" rel="noopener noreferrer">Why Too Good To Go Wants You Off the Couch (And How It Builds Customer Trust) | Hot Coffee, Hot Take</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio YouTube</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/redaction-configuration-now-generally-available-for-twilio-conve" rel="noopener noreferrer">Redaction configuration now generally available for Twilio Conversations and Voice Recordings</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/twilio-api-certificates-moving-to-aws-certificate-manager--acm--" rel="noopener noreferrer">Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting March 31, 2027</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
 </ul>
 <h3 id="vonage">Vonage</h3>
 <ul>
-<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/record-a-phone-message-with-php-dr" rel="noopener noreferrer">Record a Phone Message With PHP and Vonage</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-14">2026-12-14</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/Vonage/vonage-python-sdk/releases/tag/v4.11.0" rel="noopener noreferrer">v4.11.0</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Python SDK Releases</span><time datetime="2026-12-15">2026-12-15</time></span></li>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/opentok-documentation-is-now-in-the-vonage-developer-center" rel="noopener noreferrer">OpenTok Documentation Is Now in the Vonage Developer Center</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-15">2026-12-15</time></span></li>
 </ul>
 <h2 id="source-warnings">Source Warnings</h2>
 <ul>
-<li>Sinch Blog: Response status code does not indicate success: 403 (Forbidden).</li>
+<li>Vonage Dev YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
+<li>Twilio YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
+<li>Telnyx YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
+<li>SignalWire YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
+<li>Infobip YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
+<li>Sinch YouTube: Response status code does not indicate success: 503 (Service Unavailable).</li>
 </ul>]]></content:encoded>
     </item>
     <item>
