@@ -5,8 +5,47 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:05:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 20:35:26 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-17</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-17.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-17.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-17</h1>
+<p>Generated: 2026-12-17 12:34 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/introducing-version-1-8-of-the-vonage-video-reference-app" rel="noopener noreferrer">Introducing Version 1.8 of the Vonage Video Reference App</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ai-agent-security-best-practices-what-recent-attacks-teach-companies/" rel="noopener noreferrer">AI agent security best practices: What recent attacks teach companies</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ai-receptionist-holiday-toolkit-6-ways-keep-phones-covered/" rel="noopener noreferrer">AI Receptionist holiday toolkit: 6 ways to keep your phones covered while your team is off</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="plivo">Plivo</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/plivo/plivo-node/releases/tag/v4.80.0" rel="noopener noreferrer">v4.80.0</a><span class="story-meta"><span class="provider-badge" data-provider="plivo">Plivo</span><span>Plivo Node SDK Releases</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+<li class="story-item"><a class="story-link" href="https://github.com/plivo/plivo-python/releases/tag/v4.64.0" rel="noopener noreferrer">v4.64.0</a><span class="story-meta"><span class="provider-badge" data-provider="plivo">Plivo</span><span>Plivo Python SDK Releases</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>
+<h3 id="ringcentral">RingCentral</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ai-agent-security-best-practices-what-recent-attacks-teach-companies/" rel="noopener noreferrer">AI agent security best practices: What recent attacks teach companies</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.ringcentral.com/us/en/blog/ai-receptionist-holiday-toolkit-6-ways-keep-phones-covered/" rel="noopener noreferrer">AI Receptionist holiday toolkit: 6 ways to keep your phones covered while your team is off</a><span class="story-meta"><span class="provider-badge" data-provider="ringcentral">RingCentral</span><span>RingCentral Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>
+<h3 id="telnyx">Telnyx</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=TjRVOfIYdH4" rel="noopener noreferrer">Ask Your Grok Bot to Build You a Telnyx Voice Agent</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.youtube.com/watch?v=Jytz-PiYoqU" rel="noopener noreferrer">How We Built Our Own AI Issue Tracker on Edge Compute</a><span class="story-meta"><span class="provider-badge" data-provider="telnyx">Telnyx</span><span>Telnyx YouTube</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>
+<h3 id="twilio">Twilio</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/redesigned-twilio-status-page-with-regional-views-is-now-availab" rel="noopener noreferrer">Redesigned Twilio Status Page with regional views is now available</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>
+<h3 id="vonage">Vonage</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://developer.vonage.com/en/blog/introducing-version-1-8-of-the-vonage-video-reference-app" rel="noopener noreferrer">Introducing Version 1.8 of the Vonage Video Reference App</a><span class="story-meta"><span class="provider-badge" data-provider="vonage">Vonage</span><span>Vonage Developer Blog</span><time datetime="2026-12-17">2026-12-17</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-16</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-16.html</link>
