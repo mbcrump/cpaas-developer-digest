@@ -5,8 +5,31 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 20:33:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:51:28 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-19</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-19.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-19.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-19</h1>
+<p>Generated: 2026-12-19 11:50 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.infobip.com/developers/blog/the-overlooked-primitive-why-mcp-prompts-deserve-a-place-in-your-server" rel="noopener noreferrer">The overlooked primitive. Why MCP prompts deserve a place in your server</a><span class="story-meta"><span class="provider-badge" data-provider="infobip">Infobip</span><span>Infobip Developer Blog</span><time datetime="2026-12-18">2026-12-18</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="infobip">Infobip</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.infobip.com/developers/blog/the-overlooked-primitive-why-mcp-prompts-deserve-a-place-in-your-server" rel="noopener noreferrer">The overlooked primitive. Why MCP prompts deserve a place in your server</a><span class="story-meta"><span class="provider-badge" data-provider="infobip">Infobip</span><span>Infobip Developer Blog</span><time datetime="2026-12-18">2026-12-18</time></span></li>
+</ul>
+<h3 id="twilio">Twilio</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://github.com/twilio/conversations-ios/releases/tag/v4.0.11" rel="noopener noreferrer">Twilio Conversations Client iOS 4.0.11</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Conversations iOS SDK Releases</span><time datetime="2026-12-18">2026-12-18</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.twilio.com/en-us/changelog/conversations-hipaa-eligible-dec-2026" rel="noopener noreferrer">Twilio Conversations, Redaction Configuration, Video Media SDK, and Salesforce Service Cloud Voice are now HIPAA Eligible</a><span class="story-meta"><span class="provider-badge" data-provider="twilio">Twilio</span><span>Twilio Product Changelog</span><time datetime="2026-12-18">2026-12-18</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-18</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-18.html</link>
