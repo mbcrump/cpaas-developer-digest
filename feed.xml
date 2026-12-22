@@ -5,8 +5,26 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:03:15 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:30:04 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-22</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-22.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-22.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-22</h1>
+<p>Generated: 2026-12-22 13:29 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.infobip.com/developers/blog/mario-zagar-infobip-interview" rel="noopener noreferrer">The Long Run: Mario Žagar on 17 Years of Building, Breaking, and Shipping</a><span class="story-meta"><span class="provider-badge" data-provider="infobip">Infobip</span><span>Infobip Developer Blog</span><time datetime="2026-12-22">2026-12-22</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="infobip">Infobip</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.infobip.com/developers/blog/mario-zagar-infobip-interview" rel="noopener noreferrer">The Long Run: Mario Žagar on 17 Years of Building, Breaking, and Shipping</a><span class="story-meta"><span class="provider-badge" data-provider="infobip">Infobip</span><span>Infobip Developer Blog</span><time datetime="2026-12-22">2026-12-22</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-21</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-21.html</link>
