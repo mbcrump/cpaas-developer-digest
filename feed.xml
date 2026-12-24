@@ -5,8 +5,28 @@
     <link>https://cpaasdevdigest.com/</link>
     <description>Daily developer-centric CPaaS updates from provider blogs, YouTube channels, and SDK release feeds.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:21:33 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:19:08 GMT</lastBuildDate>
     <atom:link href="https://cpaasdevdigest.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>CPaaS Developer Digest - 2026-12-24</title>
+      <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-24.html</link>
+      <guid isPermaLink="true">https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Developer-centric CPaaS updates for 2026-12-24.</description>
+      <content:encoded><![CDATA[<h1>CPaaS Developer Digest - 2026-12-24</h1>
+<p>Generated: 2026-12-24 13:18 -08:00</p>
+<h2 id="highlights">Highlights</h2>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/ai-cx-strategy.html" rel="noopener noreferrer">AI Customer Experience Strategy for 2027: From Pilot to Resolution</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-24">2026-12-24</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/contact-center-as-a-service.html" rel="noopener noreferrer">What Is Contact Center as a Service (CCaaS)? A Buyer’s Guide for 2027</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-23">2026-12-23</time></span></li>
+</ul>
+<h2 id="by-provider">By Provider</h2>
+<h3 id="nextiva">Nextiva</h3>
+<ul>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/ai-cx-strategy.html" rel="noopener noreferrer">AI Customer Experience Strategy for 2027: From Pilot to Resolution</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-24">2026-12-24</time></span></li>
+<li class="story-item"><a class="story-link" href="https://www.nextiva.com/blog/contact-center-as-a-service.html" rel="noopener noreferrer">What Is Contact Center as a Service (CCaaS)? A Buyer’s Guide for 2027</a><span class="story-meta"><span class="provider-badge" data-provider="nextiva">Nextiva</span><span>Nextiva Blog</span><time datetime="2026-12-23">2026-12-23</time></span></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>CPaaS Developer Digest - 2026-12-23</title>
       <link>https://cpaasdevdigest.com/cpaas-developer-digest-2026-12-23.html</link>
